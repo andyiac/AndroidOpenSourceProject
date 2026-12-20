@@ -316,3 +316,8 @@ A High Copy WeChat ,SNS APP (高仿微信)
 
 
 
+
+1. **yoio**  
+Brazilian open source Android chatbot (MIT), no AI and no language model, learns by chatting, powered by the YIO-3 engine.  
+[https://github.com/bitchballout/yoio-bot](https://github.com/bitchballout/yoio-bot)  
+[Download](https://yoio.is-a.bot)  
